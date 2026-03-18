@@ -1,48 +1,39 @@
-# Data Engineering Project Template
+# Big Data Processing Project (PySpark)
 
-This repository serves as a personal template for creating structured data engineering projects.
+## Overview
+This project focuses on processing large-scale datasets using Apache Spark and PySpark, simulating real-world big data workflows.
 
 It includes:
-- Standard folder structure
-- README template
-- Recommended setup practices
+- Distributed data processing using PySpark
+- Data transformation and aggregation
+- Working with large datasets efficiently
+- Applying scalable data engineering techniques
 
----
+## Tech Stack
+- Python
+- Apache Spark (PySpark)
+- Spark SQL
 
-## Project Structure
+## Architecture (Planned)
+Raw dataset  
+↓  
+PySpark processing  
+↓  
+Data transformation and aggregation  
+↓  
+Processed dataset output  
 
+## Status
+🚧 In Progress
 
-/src # Source code (ETL scripts, pipelines)
-/data # Raw and processed data
-/notebooks # Exploratory analysis and experiments
+## Learning Objectives
+- Understand distributed data processing
+- Work with Spark DataFrames and transformations
+- Optimize large-scale data workflows
+- Apply big data engineering concepts
 
+## Learning Journey
+This project is part of my transition into Data Engineering, focusing on scalable data processing technologies used in modern data platforms.
 
----
-
-## How to Use
-
-1. Create a new repository
-2. Copy this structure:
-   - /src
-   - /data
-   - /notebooks
-3. Add a README using the standard template
-4. Follow consistent commit messages
-
----
-
-## README Template
----
-
-## Commit Message Examples
-
-- Initialize project structure
-- Add data ingestion script
-- Implement data transformation logic
-- Add Airflow pipeline
-
----
-
-## Notes
-
-This template is used to maintain consistency, clarity, and professional structure across all projects.
+## Author
+Jeremy Trindade
